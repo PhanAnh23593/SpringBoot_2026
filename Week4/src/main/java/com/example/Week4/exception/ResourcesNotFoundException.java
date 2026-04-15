@@ -1,0 +1,7 @@
+package com.example.Week4.exception;
+
+public class ResourcesNotFoundException extends RuntimeException {
+  public ResourcesNotFoundException(String message) {
+    super(message);
+  }
+}
